@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"        # pip, maven, gradle, docker, github-actions, etc.
+    directory: "/"                  # location of the manifest (package.json, etc.)
+    schedule:
+      interval: "weekly"            # daily | weekly | monthly
+    open-pull-requests-limit: 10
+    labels:
+      - "dependencies"
+    reviewers:
+      - "your-team"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
